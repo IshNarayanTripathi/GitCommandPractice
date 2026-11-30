@@ -18,6 +18,9 @@ def view_tasks():
 def delete_task(task_id):
     print(f"Deleting task: {task_id}")
 
+def calculate_total(price, quantity):
+    return price * quantity
+
 def update_task(task_id, new_title):
     for task in tasks:
         if task["id"] == task_id:
@@ -31,8 +34,4 @@ if __name__ == "__main__":
     add_task("Learn Git")
     add_task("Practice Git commands")
     view_tasks()
-<<<<<<< HEAD
-    message = "TestA branch message"
-=======
-    message = "testB branch message"
->>>>>>> TestB
+    message = "TestA branch message - TestB branch message"
