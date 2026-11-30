@@ -31,4 +31,8 @@ if __name__ == "__main__":
     add_task("Learn Git")
     add_task("Practice Git commands")
     view_tasks()
+<<<<<<< HEAD
     message = "TestA branch message"
+=======
+    message = "testB branch message"
+>>>>>>> TestB
